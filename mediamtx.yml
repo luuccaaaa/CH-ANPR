@@ -1,0 +1,10 @@
+# MediaMTX configuration for license plate detection
+# Allows publishing and reading from any path
+
+paths:
+  all:
+    # Allow anyone to publish and read
+    source: publisher
+    sourceOnDemand: no
+    runOnReady: ""
+    runOnNotReady: ""
